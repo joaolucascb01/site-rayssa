@@ -1,0 +1,182 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at 20% 20%, #1DB95422, transparent),
+              radial-gradient(circle at 80% 80%, #ffffff11, transparent),
+              #000;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* 🎬 Intro */
+.intro {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro h1 {
+  font-size: 48px;
+}
+
+.intro button {
+  background-color: #1DB954;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* 🎵 Player */
+.player {
+  background: #181818;
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 320px;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.cover {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.play-btn {
+  background-color: #1DB954;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #333;
+  border-radius: 10px;
+  margin-top: 15px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 100%;
+  background: #1DB954;
+  animation: progressAnim 10s linear infinite;
+}
+
+@keyframes progressAnim {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+/* 💬 Mensagem */
+.message {
+  margin-top: 25px;
+  font-size: 18px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* 📅 Contador */
+.counter {
+  margin-top: 40px;
+}
+
+.counter h1 {
+  font-size: 40px;
+  color: #1DB954;
+}
+
+/* 📸 Galeria */
+.gallery {
+  margin-top: 40px;
+}
+
+.gallery img {
+  width: 45%;
+  max-width: 200px;
+  border-radius: 20px;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 30px #1DB95455;
+}
+
+/* ❤️ Final */
+.final {
+  margin-top: 60px;
+}
+
+.love-btn {
+  background-color: #1DB954;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+}
+
+.love-message {
+  margin-top: 30px;
+  animation: fadeIn 2s ease-in-out;
+  position: relative;
+}
+
+.small-text {
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+.hearts-bg {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+.hearts-bg span {
+  position: absolute;
+  bottom: 0;
+  animation: rise 5s linear infinite;
+  font-size: 20px;
+}
+
+@keyframes rise {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-800px); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 📱 Responsividade extra */
+@media (max-width: 480px) {
+  .counter h1 {
+    font-size: 32px;
+  }
+
+  .gallery img {
+    width: 80%;
+  }
+
+  .intro h1 {
+    font-size: 36px;
+  }
+}

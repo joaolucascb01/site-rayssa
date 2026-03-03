@@ -1,0 +1,292 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at 20% 20%, #1DB95422, transparent),
+              radial-gradient(circle at 80% 80%, #ffffff11, transparent),
+              #000;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 40px;
+}
+
+.player {
+  background: #181818;
+  padding: 20px;
+  border-radius: 20px;
+  width: 320px;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.cover {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.play-btn {
+  background-color: #1DB954;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.play-btn:hover {
+  transform: scale(1.05);
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #333;
+  border-radius: 10px;
+  margin-top: 15px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  width: 100%;
+  background: #1DB954;
+  border-radius: 10px;
+  animation: progressAnim 10s linear infinite;
+}
+
+@keyframes progressAnim {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+.message {
+  margin-top: 30px;
+  font-size: 20px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.gallery {
+  margin-top: 40px;
+}
+
+.gallery img {
+  width: 200px;
+  border-radius: 20px;
+  margin: 10px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 30px #1DB95455;
+}
+
+.final {
+  margin-top: 60px;
+}
+
+.love-btn {
+  background-color: #1DB954;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.love-message {
+  margin-top: 40px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  animation: fadeIn 2s ease-in-out;
+  position: relative;
+}
+
+.small-text {
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+.hearts-bg {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
+
+.hearts-bg span {
+  position: absolute;
+  bottom: 0;
+  animation: rise 5s linear infinite;
+  font-size: 20px;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-800px);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.intro-container {
+  height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #1db954 0%, #0f2027 60%, #000 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.intro-content {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1.2s ease;
+}
+
+.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.title {
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 20px;
+  animation: pulse 2s infinite;
+}
+
+.subtitle {
+  color: #dcdcdc;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+}
+
+.enter-button {
+  background: #1db954;
+  border: none;
+  padding: 15px 60px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 0 15px rgba(29, 185, 84, 0.6);
+}
+
+.enter-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(29, 185, 84, 0.9);
+}
+
+@keyframes pulse {
+  0% { opacity: 0.8; }
+  50% { opacity: 1; }
+  100% { opacity: 0.8; }
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px) {
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .enter-button {
+    width: 100%;
+    padding: 15px;
+  }
+}
+body {
+  margin: 0;
+  background: black;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(29,185,84,0.6);
+}
+.intro {
+  height: 100vh;
+  background: linear-gradient(180deg, #0f2027, #000);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.intro-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 30px;
+  border: 4px solid #1db954;
+  box-shadow: 0 0 30px rgba(29,185,84,0.6);
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.intro h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.intro button {
+  background: #1db954;
+  border: none;
+  padding: 15px 60px;
+  border-radius: 50px;
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.intro button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(29,185,84,0.6);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
